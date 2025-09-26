@@ -1,0 +1,30 @@
+/* Buttons */
+.btn-register {
+    background-color: white !important;
+    color: black !important;
+    border: none !important;
+  }
+  
+  .btn-register:hover {
+    background-color: #f2f2f2 !important;
+    color: black !important;
+  }
+  
+  .btn-no-border {
+    border: none !important;
+    background: transparent !important;
+    padding: 0;
+  }
+  
+  /* Text */
+  .text-subtle {
+    color: #6c757d !important;
+  }
+  
+  /* Cards */
+  .card-dark {
+    background-color: #1C202B !important;
+    color: white !important;
+    border: none !important;
+  }
+  
